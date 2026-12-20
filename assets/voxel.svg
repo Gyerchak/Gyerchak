@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <title>Isometric terrain section</title>
+  <rect width="100" height="100" rx="19" fill="#102833"/>
+  <path fill="#dc5738" d="M12 43L50 61V91L12 72Z"/>
+  <path fill="#973d31" d="M50 61L88 43V72L50 91Z"/>
+  <path fill="#548d87" d="M12 43L50 61V72L12 53Z"/>
+  <path fill="#32666c" d="M50 61L88 43V53L50 72Z"/>
+  <path fill="#85c6b5" d="M12 43L50 24L88 43L50 62Z"/>
+  <path fill="#457e7c" d="M24 25L50 38V54L24 41Z"/>
+  <path fill="#21505f" d="M50 38L76 25V41L50 54Z"/>
+  <path fill="#ffe2a1" d="M24 25L50 12L76 25L50 38Z"/>
+  <path fill="#ff9a4f" d="M17 56L25 60V67L17 63ZM34 71L44 76V81L34 76ZM65 73L77 67V73L65 79Z"/>
+</svg>

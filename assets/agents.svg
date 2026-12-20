@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <title>Terminal branching into tasks</title>
+  <rect width="100" height="100" rx="19" fill="#102833"/>
+  <g stroke="#79b8b2" stroke-width="4" fill="none">
+    <path d="M37 50H70M44 50C59 50 48 21 64 21H74M44 50C59 50 48 79 64 79H74"/>
+  </g>
+  <path fill="none" stroke="#fff1d2" stroke-width="7" d="M13 34L29 50L13 66"/>
+  <circle cx="76" cy="21" r="8" fill="#ffb15e"/>
+  <circle cx="76" cy="50" r="8" fill="#f36a39"/>
+  <circle cx="76" cy="79" r="8" fill="#80c9bc"/>
+</svg>

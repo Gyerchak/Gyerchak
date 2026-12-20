@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <title>Flame and water</title>
+  <rect width="100" height="100" rx="19" fill="#102833"/>
+  <path fill="#f35f39" d="M25 67C12 41 45 38 41 17Q51 19 54 32Q63 20 57 10C76 22 84 41 69 60L47 77Z"/>
+  <path fill="#ffb356" d="M30 64C24 53 51 49 48 34L54 43Q68 32 67 21C79 50 58 54 56 70Z"/>
+  <path fill="#ffeecc" d="M39 61Q41 56 56 50L51 61Z"/>
+  <path fill="#6db9b2" d="M9 65C40 68 62 59 83 36Q88 53 73 66L88 61Q77 90 44 87Q23 85 11 72Q46 83 64 66Q36 77 9 65Z"/>
+  <path fill="#fff1d2" d="M9 65Q59 63 83 36Q76 63 37 68Z"/>
+  <path fill="#2f6d79" d="M27 81Q49 87 76 72Q56 93 27 81Z"/>
+</svg>
