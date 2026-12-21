@@ -48,9 +48,9 @@ I use C++23, C23 and Vulkan for native work, JavaScript and CSS for web interfac
 <summary><b>GitHub activity &amp; languages</b></summary>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./github-metrics-dark.svg#gh-dark-mode-only">
-  <source media="(prefers-color-scheme: light)" srcset="./github-metrics-light.svg#gh-light-mode-only">
-  <img alt="GitHub activity, languages and contribution calendar" src="./github-metrics-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./github-metrics-dark.svg?v=202612210836#gh-dark-mode-only">
+  <source media="(prefers-color-scheme: light)" srcset="./github-metrics-light.svg?v=202612210836#gh-light-mode-only">
+  <img alt="GitHub activity, languages and contribution calendar" src="./github-metrics-light.svg?v=202612210836">
 </picture>
 
 </details>
