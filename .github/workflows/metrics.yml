@@ -6,7 +6,12 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [".github/workflows/metrics.yml", ".github/scripts/darkify.py", ".github/scripts/rotate_calendar.py"]
+    paths:
+      - ".github/workflows/metrics.yml"
+      - ".github/scripts/darkify.py"
+      - ".github/scripts/rotate_calendar.py"
+      - ".github/scripts/refresh_metrics_urls.py"
+      - ".github/tests/test_refresh.py"
 
 permissions:
   contents: write
@@ -46,12 +51,11 @@ jobs:
       - name: Generate dark-mode variant
         run: python3 .github/scripts/darkify.py github-metrics-light.svg github-metrics-dark.svg
 
-      - name: Bump image cache-buster in README
-        run: |
-          VERSION="v=$(date -u +%Y%m%d%H%M)"
-          sed -i "s|github-metrics-light.svg#gh-light-mode-only|github-metrics-light.svg?$VERSION#gh-light-mode-only|" README.md
-          sed -i "s|github-metrics-dark.svg#gh-dark-mode-only|github-metrics-dark.svg?$VERSION#gh-dark-mode-only|" README.md
-          sed -i "s|src=\"./github-metrics-light.svg\"|src=\"./github-metrics-light.svg?$VERSION\"|" README.md
+      - name: Test metrics URL updates
+        run: python3 .github/tests/test_refresh.py
+
+      - name: Refresh README metrics URLs
+        run: python3 .github/scripts/refresh_metrics_urls.py
 
       - name: Commit metrics
         run: |

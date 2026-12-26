@@ -17,8 +17,8 @@ I build games and developer tools in **Przeworsk, Poland**. Most of my code star
 
 <p>
   <a href="https://github.com/Gyerchak/agent-code"><img src="assets/agents.svg" align="left" width="62" alt=""></a>
-  <strong><a href="https://github.com/Gyerchak/agent-code">Agent Code</a></strong> · <a href="https://github.com/Gyerchak/agent-code#install">Install</a><br>
-  One terminal for Codex, Claude Code, OpenCode and DeepSeek. I built a live map so I can follow parallel tasks from my phone.
+  <strong><a href="https://github.com/Gyerchak/agent-code">Agent Code</a></strong> · <a href="https://github.com/Gyerchak/agent-code#install">Install</a> · <a href="https://github.com/Gyerchak/agent-code/blob/main/app/docs/creator.md">Creative mode</a><br>
+  One terminal for Codex, Claude Code, OpenCode and DeepSeek. Track parallel tasks from your phone and storyboard or review video shots in Creative mode.
 </p>
 
 <p>
@@ -48,9 +48,9 @@ I use C++23, C23 and Vulkan for native work, JavaScript and CSS for web interfac
 <summary><b>GitHub activity &amp; languages</b></summary>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./github-metrics-dark.svg?v=202612210836#gh-dark-mode-only">
-  <source media="(prefers-color-scheme: light)" srcset="./github-metrics-light.svg?v=202612210836#gh-light-mode-only">
-  <img alt="GitHub activity, languages and contribution calendar" src="./github-metrics-light.svg?v=202612210836">
+  <source media="(prefers-color-scheme: dark)" srcset="./github-metrics-dark.svg?v=03306e90aebf1330#gh-dark-mode-only">
+  <source media="(prefers-color-scheme: light)" srcset="./github-metrics-light.svg?v=03306e90aebf1330#gh-light-mode-only">
+  <img alt="GitHub activity, languages and contribution calendar" src="./github-metrics-light.svg?v=03306e90aebf1330">
 </picture>
 
 </details>
