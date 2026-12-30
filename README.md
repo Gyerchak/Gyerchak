@@ -92,11 +92,11 @@ Build a town, recruit an army and lead it into turn-based tactical battles. Play
 
 <p>
 <a href="https://gyerchak.github.io/Gyerchak/"><picture>
-  <source media="(max-width: 560px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 960px) and (prefers-color-scheme: dark)" srcset="assets/activity-small-dark.svg?v=09ff8eb505d1">
-  <source media="(max-width: 560px), (min-width: 768px) and (max-width: 960px)" srcset="assets/activity-small-light.svg?v=5a762bd77557">
-  <source media="(prefers-color-scheme: dark)" srcset="./github-metrics-dark.svg?v=b07426e21148abf1#gh-dark-mode-only">
-  <source media="(prefers-color-scheme: light)" srcset="./github-metrics-light.svg?v=b07426e21148abf1#gh-light-mode-only">
-  <img alt="A year of GitHub contributions, streaks and languages. Open the interactive calendar." width="100%" src="./github-metrics-light.svg?v=b07426e21148abf1">
+  <source media="(max-width: 560px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 960px) and (prefers-color-scheme: dark)" srcset="assets/activity-small-dark.svg?v=09e8f9d5c5fb">
+  <source media="(max-width: 560px), (min-width: 768px) and (max-width: 960px)" srcset="assets/activity-small-light.svg?v=dedc982ce261">
+  <source media="(prefers-color-scheme: dark)" srcset="./github-metrics-dark.svg?v=7993aa8cdd736d27#gh-dark-mode-only">
+  <source media="(prefers-color-scheme: light)" srcset="./github-metrics-light.svg?v=7993aa8cdd736d27#gh-light-mode-only">
+  <img alt="A year of GitHub contributions, streaks and languages. Open the interactive calendar." width="100%" src="./github-metrics-light.svg?v=7993aa8cdd736d27">
 </picture></a>
 </p>
 
