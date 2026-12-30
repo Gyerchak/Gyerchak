@@ -2,68 +2,68 @@ name: Metrics
 
 on:
   schedule:
-    - cron: "0 2 * * *"  # daily, 02:00 UTC
+    - cron: "0 2 * * *"
   workflow_dispatch:
   push:
     branches: [main]
     paths:
       - ".github/workflows/metrics.yml"
-      - ".github/scripts/darkify.py"
-      - ".github/scripts/rotate_calendar.py"
-      - ".github/scripts/refresh_metrics_urls.py"
-      - ".github/tests/test_refresh.py"
+      - ".github/scripts/**"
+      - ".github/tests/**"
+      - "assets/*.svg"
+      - "site/**"
+      - "README.md"
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: profile-metrics
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   metrics:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
-      - uses: actions/checkout@v5
-
-      - uses: lowlighter/metrics@latest
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
-          token: ${{ secrets.METRICS_TOKEN }}
-          filename: github-metrics-light.svg
-          base: header, activity, repositories
-          retries: 5
-          output_action: none
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: full-year
-          plugin_languages: yes
-          plugin_languages_limit: 10
-          plugin_languages_details: bytes-size, percentage
-          plugin_languages_sections: most-used
-          plugin_licenses: yes
-          plugin_licenses_ratio: yes
-          config_display: large
-
-      - name: Rotate isometric calendar
+          node-version: 24
+          package-manager-cache: false
+      - name: Fetch contribution counts and public language sizes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node .github/scripts/data.mjs
+      - name: Render and check the profile
         run: |
-          cp /metrics_renders/github-metrics-light.svg ./github-metrics-light.svg
-          python3 .github/scripts/rotate_calendar.py github-metrics-light.svg
-
-      - name: Generate dark-mode variant
-        run: python3 .github/scripts/darkify.py github-metrics-light.svg github-metrics-dark.svg
-
-      - name: Test metrics URL updates
-        run: python3 .github/tests/test_refresh.py
-
-      - name: Refresh README metrics URLs
-        run: python3 .github/scripts/refresh_metrics_urls.py
-
-      - name: Commit metrics
+          node .github/scripts/render.mjs
+          python3 .github/scripts/refresh_metrics_urls.py
+          node --test .github/tests/calendar.test.mjs
+          python3 .github/tests/test_refresh.py
+      - name: Commit changed graphics and counts
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add github-metrics-light.svg github-metrics-dark.svg README.md
+          git add github-metrics-light.svg github-metrics-dark.svg assets/works assets/activity-small-*.svg site/activity.json README.md
           if ! git diff --cached --quiet; then
             git commit -m "chore: update GitHub metrics"
-            git pull --rebase origin main
             git push
           fi
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5
+        with:
+          path: site
+  publish:
+    needs: metrics
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish interactive calendar
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="324" height="43" viewBox="0 0 324 43" role="img" aria-label="Minkraft · C++ 85.0%"><title>Minkraft · C++ 85.0%</title><g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif"><style>text{fill:#1f3448} @media(prefers-color-scheme:dark){text{fill:#e3edf8}}</style><svg x="0" y="4" width="35" height="35" viewBox="0 0 100 100" fill="none">
+  <title>Isometric terrain section</title>
+  <rect width="100" height="100" rx="19" fill="#102833"/>
+  <path fill="#dc5738" d="M12 43L50 61V91L12 72Z"/>
+  <path fill="#973d31" d="M50 61L88 43V72L50 91Z"/>
+  <path fill="#548d87" d="M12 43L50 61V72L12 53Z"/>
+  <path fill="#32666c" d="M50 61L88 43V53L50 72Z"/>
+  <path fill="#85c6b5" d="M12 43L50 24L88 43L50 62Z"/>
+  <path fill="#457e7c" d="M24 25L50 38V54L24 41Z"/>
+  <path fill="#21505f" d="M50 38L76 25V41L50 54Z"/>
+  <path fill="#ffe2a1" d="M24 25L50 12L76 25L50 38Z"/>
+  <path fill="#ff9a4f" d="M17 56L25 60V67L17 63ZM34 71L44 76V81L34 76ZM65 73L77 67V73L65 79Z"/>
+</svg>
+<text x="43" y="26.5" font-size="15" font-weight="700" text-anchor="start" fill="currentColor">Minkraft</text><clipPath id="strip"><rect x="204" y="11" width="119" height="5" rx="2.5" fill="white"/></clipPath><g clip-path="url(#strip)"><rect x="204" y="11" width="101.2" height="5" rx="0" fill="#f34b7d"/><rect x="305.2" y="11" width="12.4" height="5" rx="0" fill="#89e051"/><rect x="317.5" y="11" width="2.2" height="5" rx="0" fill="#5686a5"/><rect x="319.7" y="11" width="1.8" height="5" rx="0" fill="#555555"/><rect x="321.4" y="11" width="1.6" height="5" rx="0" fill="#DA3434"/></g><text x="323" y="32" font-size="11" font-weight="550" text-anchor="end" fill="currentColor">C++ 85.0%</text><circle cx="256.6" cy="28.3" r="3" fill="#f34b7d"/></g></svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="324" height="43" viewBox="0 0 324 43" role="img" aria-label="Embermarch · C++ 92.7%"><title>Embermarch · C++ 92.7%</title><g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif"><style>text{fill:#1f3448} @media(prefers-color-scheme:dark){text{fill:#e3edf8}}</style><svg x="0" y="4" width="35" height="35" viewBox="0 0 100 100" fill="none">
+  <title>A fortress flying a red pennant</title>
+  <rect width="100" height="100" rx="19" fill="#102833"/>
+  <path d="M48 13H52V42H48Z" fill="#fff1d2"/><path d="M52 11L82 16L52 28Z" fill="#f35f39"/>
+  <path d="M31 72V34H69V72Z" fill="#e98745"/>
+  <path d="M13 44H24V53H32V44H42V53H58V44H68V53H76V44H87V84H13Z" fill="#ffd591"/>
+  <path d="M39 85V69Q50 54 61 69V85ZM21 61H27V73H21ZM73 61H79V73H73Z" fill="#21505f"/>
+  <path d="M10 85H90" stroke="#80c7b5" stroke-width="5"/>
+</svg>
+<text x="43" y="26.5" font-size="15" font-weight="700" text-anchor="start" fill="currentColor">Embermarch</text><clipPath id="strip"><rect x="204" y="11" width="119" height="5" rx="2.5" fill="white"/></clipPath><g clip-path="url(#strip)"><rect x="204" y="11" width="110.4" height="5" rx="0" fill="#f34b7d"/><rect x="314.4" y="11" width="6.1" height="5" rx="0" fill="#89e051"/><rect x="320.4" y="11" width="2.3" height="5" rx="0" fill="#DA3434"/><rect x="322.6" y="11" width="0.5" height="5" rx="0" fill="#264b99"/></g><text x="323" y="32" font-size="11" font-weight="550" text-anchor="end" fill="currentColor">C++ 92.7%</text><circle cx="256.6" cy="28.3" r="3" fill="#f34b7d"/></g></svg>

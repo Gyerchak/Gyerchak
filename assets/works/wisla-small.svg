@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="324" height="43" viewBox="0 0 324 43" role="img" aria-label="Wisła · C++ 79.9%"><title>Wisła · C++ 79.9%</title><g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif"><style>text{fill:#1f3448} @media(prefers-color-scheme:dark){text{fill:#e3edf8}}</style><svg x="0" y="4" width="35" height="35" viewBox="0 0 100 100" fill="none">
+  <title>A river between two rail stations</title>
+  <rect width="100" height="100" rx="19" fill="#102833"/>
+  <path d="M0 68L23 43L35 50L60 23L100 55V94H0Z" fill="#32666c"/>
+  <path d="M36 8Q79 29 47 44T56 72T51 100" fill="none" stroke="#77d1d1" stroke-width="9"/>
+  <path d="M15 66L84 45" stroke="#ffac59" stroke-width="9"/>
+  <path d="M16 66L83 45" stroke="#102833" stroke-width="4" stroke-dasharray="2 5"/>
+  <g stroke="#102833" stroke-width="4" fill="#ffe2a1"><circle cx="18" cy="65" r="9"/><circle cx="82" cy="46" r="9"/></g>
+</svg>
+<text x="43" y="26.5" font-size="15" font-weight="700" text-anchor="start" fill="currentColor">Wisła</text><clipPath id="strip"><rect x="204" y="11" width="119" height="5" rx="2.5" fill="white"/></clipPath><g clip-path="url(#strip)"><rect x="204" y="11" width="95.1" height="5" rx="0" fill="#f34b7d"/><rect x="299" y="11" width="18.7" height="5" rx="0" fill="#3572A5"/><rect x="317.6" y="11" width="3.7" height="5" rx="0" fill="#89e051"/><rect x="321.3" y="11" width="1.4" height="5" rx="0" fill="#DA3434"/><rect x="322.6" y="11" width="0.3" height="5" rx="0" fill="#264b99"/><rect x="322.9" y="11" width="0.2" height="5" rx="0" fill="#384d54"/></g><text x="323" y="32" font-size="11" font-weight="550" text-anchor="end" fill="currentColor">C++ 79.9%</text><circle cx="256.6" cy="28.3" r="3" fill="#f34b7d"/></g></svg>

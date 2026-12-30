@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="58" viewBox="0 0 846 58" role="img" aria-label="Globe-Game · C++ 78.3% · Shell 18.0% · GLSL 2.6%"><title>Globe-Game · C++ 78.3% · Shell 18.0% · GLSL 2.6%</title><g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif"><style>text{fill:#1f3448} @media(prefers-color-scheme:dark){text{fill:#e3edf8}}</style><svg x="0" y="3" width="52" height="52" viewBox="0 0 100 100" fill="none">
+  <title>Globe and orbital path</title>
+  <rect width="100" height="100" rx="19" fill="#102833"/>
+  <g fill="none" stroke="#86c5b7" stroke-width="2.3" transform="rotate(22 50 50)">
+    <circle cx="50" cy="50" r="34" fill="#20505b"/>
+    <ellipse cx="50" cy="50" rx="17" ry="34"/>
+    <path d="M50 16V84M16 50H84M22 30Q50 42 78 30M22 70Q50 58 78 70"/>
+  </g>
+  <path d="M17 51C-23 120 117 18 86 31" fill="none" stroke="#ffca78" stroke-width="3.5"/>
+  <path d="M75 5L77 17L88 20L77 23L74 34L71 23L60 20L71 17Z" fill="#fff1d2"/>
+  <circle cx="51" cy="60.5" r="6" fill="#ff723e"/>
+</svg>
+<text x="67" y="36" font-size="22" font-weight="700" text-anchor="start" fill="currentColor">Globe-Game</text><clipPath id="strip"><rect x="500" y="15" width="345" height="7" rx="3.5" fill="white"/></clipPath><g clip-path="url(#strip)"><rect x="500" y="15" width="270.2" height="7" rx="0" fill="#f34b7d"/><rect x="770.2" y="15" width="62" height="7" rx="0" fill="#89e051"/><rect x="832.1" y="15" width="8.9" height="7" rx="0" fill="#5686a5"/><rect x="840.9" y="15" width="4.1" height="7" rx="0" fill="#427819"/></g><text x="845" y="43" font-size="13" font-weight="550" text-anchor="end" fill="currentColor">GLSL 2.6%</text><circle cx="768" cy="38.6" r="4" fill="#5686a5"/><text x="752" y="43" font-size="13" font-weight="550" text-anchor="end" fill="currentColor">Shell 18.0%</text><circle cx="659.6" cy="38.6" r="4" fill="#89e051"/><text x="643.6" y="43" font-size="13" font-weight="550" text-anchor="end" fill="currentColor">C++ 78.3%</text><circle cx="566.6" cy="38.6" r="4" fill="#f34b7d"/></g></svg>

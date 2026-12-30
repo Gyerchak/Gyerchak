@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="324" height="43" viewBox="0 0 324 43" role="img" aria-label="Brinewake · C++ 94.2%"><title>Brinewake · C++ 94.2%</title><g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif"><style>text{fill:#1f3448} @media(prefers-color-scheme:dark){text{fill:#e3edf8}}</style><svg x="0" y="4" width="35" height="35" viewBox="0 0 100 100" fill="none">
+  <title>Sailing ship on an evening tide</title>
+  <rect width="100" height="100" rx="19" fill="#102833"/>
+  <circle cx="71" cy="30" r="17" fill="#f58945"/>
+  <path d="M49 10V61H14Z" fill="#ffe2a1"/><path d="M55 25V61H84Z" fill="#80c7b5"/>
+  <path d="M10 66H91L76 80H26Z" fill="#e76936"/>
+  <path d="M8 84Q20 78 30 84T50 84T70 84T91 84" fill="none" stroke="#80c7b5" stroke-width="5"/>
+</svg>
+<text x="43" y="26.5" font-size="15" font-weight="700" text-anchor="start" fill="currentColor">Brinewake</text><clipPath id="strip"><rect x="204" y="11" width="119" height="5" rx="2.5" fill="white"/></clipPath><g clip-path="url(#strip)"><rect x="204" y="11" width="112.1" height="5" rx="0" fill="#f34b7d"/><rect x="316.1" y="11" width="4.6" height="5" rx="0" fill="#5686a5"/><rect x="320.6" y="11" width="2.4" height="5" rx="0" fill="#DA3434"/></g><text x="323" y="32" font-size="11" font-weight="550" text-anchor="end" fill="currentColor">C++ 94.2%</text><circle cx="256.6" cy="28.3" r="3" fill="#f34b7d"/></g></svg>
