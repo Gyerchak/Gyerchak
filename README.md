@@ -9,8 +9,8 @@ I build games and developer tools in **Przeworsk, Poland**. Since the summer of 
 
 <p>
 <a href="https://github.com/Gyerchak/Clanker-Code"><picture>
-  <source media="(max-width: 560px), (min-width: 768px) and (max-width: 960px)" srcset="assets/works/clanker-small.svg?v=4c481b13cc29">
-  <img src="assets/works/clanker.svg?v=5017089961af" width="100%" alt="Clanker-Code · repository and language breakdown">
+  <source media="(max-width: 560px), (min-width: 768px) and (max-width: 960px)" srcset="assets/works/clanker-small.svg?v=2567478e91fe">
+  <img src="assets/works/clanker.svg?v=6bd1ff135f89" width="100%" alt="Clanker-Code · repository and language breakdown">
 </picture></a>
 </p>
 
@@ -24,8 +24,8 @@ I built **Clanker-Code** to run Codex, Claude Code and local models side by side
 
 <p>
 <a href="https://github.com/Gyerchak/elemental-moba"><picture>
-  <source media="(max-width: 560px), (min-width: 768px) and (max-width: 960px)" srcset="assets/works/element-small.svg?v=42d87a2d732b">
-  <img src="assets/works/element.svg?v=917629aead6f" width="100%" alt="Elemental MOBA · repository and language breakdown">
+  <source media="(max-width: 560px), (min-width: 768px) and (max-width: 960px)" srcset="assets/works/element-small.svg?v=39b01c2ae9f4">
+  <img src="assets/works/element.svg?v=50dbc7783fd9" width="100%" alt="Elemental MOBA · repository and language breakdown">
 </picture></a>
 </p>
 
@@ -51,8 +51,8 @@ Explore hills, caves and forests in a voxel world generated as you go. Dig acros
 
 <p>
 <a href="https://github.com/Gyerchak/Wisla"><picture>
-  <source media="(max-width: 560px), (min-width: 768px) and (max-width: 960px)" srcset="assets/works/wisla-small.svg?v=0f55ccb1e9aa">
-  <img src="assets/works/wisla.svg?v=0750154f7323" width="100%" alt="Wisła · repository and language breakdown">
+  <source media="(max-width: 560px), (min-width: 768px) and (max-width: 960px)" srcset="assets/works/wisla-small.svg?v=1f83feda40a4">
+  <img src="assets/works/wisla.svg?v=ea11d8ea2700" width="100%" alt="Wisła · repository and language breakdown">
 </picture></a>
 </p>
 
@@ -92,11 +92,11 @@ Build a town, recruit an army and lead it into turn-based tactical battles. Play
 
 <p>
 <a href="https://gyerchak.github.io/Gyerchak/"><picture>
-  <source media="(max-width: 560px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 960px) and (prefers-color-scheme: dark)" srcset="assets/activity-small-dark.svg?v=09e8f9d5c5fb">
-  <source media="(max-width: 560px), (min-width: 768px) and (max-width: 960px)" srcset="assets/activity-small-light.svg?v=dedc982ce261">
-  <source media="(prefers-color-scheme: dark)" srcset="./github-metrics-dark.svg?v=7993aa8cdd736d27#gh-dark-mode-only">
-  <source media="(prefers-color-scheme: light)" srcset="./github-metrics-light.svg?v=7993aa8cdd736d27#gh-light-mode-only">
-  <img alt="A year of GitHub contributions, streaks and languages. Open the interactive calendar." width="100%" src="./github-metrics-light.svg?v=7993aa8cdd736d27">
+  <source media="(max-width: 560px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 960px) and (prefers-color-scheme: dark)" srcset="assets/activity-small-dark.svg?v=fe525e3b2240">
+  <source media="(max-width: 560px), (min-width: 768px) and (max-width: 960px)" srcset="assets/activity-small-light.svg?v=7f7e385b8a6a">
+  <source media="(prefers-color-scheme: dark)" srcset="./github-metrics-dark.svg?v=8d50d88b99f45ffc#gh-dark-mode-only">
+  <source media="(prefers-color-scheme: light)" srcset="./github-metrics-light.svg?v=8d50d88b99f45ffc#gh-light-mode-only">
+  <img alt="A year of GitHub contributions, streaks and languages. Open the interactive calendar." width="100%" src="./github-metrics-light.svg?v=8d50d88b99f45ffc">
 </picture></a>
 </p>
 
