@@ -9,8 +9,8 @@ I build games and developer tools in **Przeworsk, Poland**. Since the summer of 
 
 <p>
 <a href="https://github.com/Gyerchak/Clanker-Code"><picture>
-  <source media="(max-width: 560px), (min-width: 768px) and (max-width: 960px)" srcset="assets/works/clanker-small.svg?v=2567478e91fe">
-  <img src="assets/works/clanker.svg?v=6bd1ff135f89" width="100%" alt="Clanker-Code · repository and language breakdown">
+  <source media="(max-width: 560px), (min-width: 768px) and (max-width: 960px)" srcset="assets/works/clanker-small.svg?v=62b293bb99db">
+  <img src="assets/works/clanker.svg?v=5bfad3b16dbd" width="100%" alt="Clanker-Code · repository and language breakdown">
 </picture></a>
 </p>
 
@@ -92,11 +92,11 @@ Build a town, recruit an army and lead it into turn-based tactical battles. Play
 
 <p>
 <a href="https://gyerchak.github.io/Gyerchak/"><picture>
-  <source media="(max-width: 560px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 960px) and (prefers-color-scheme: dark)" srcset="assets/activity-small-dark.svg?v=fe525e3b2240">
-  <source media="(max-width: 560px), (min-width: 768px) and (max-width: 960px)" srcset="assets/activity-small-light.svg?v=7f7e385b8a6a">
-  <source media="(prefers-color-scheme: dark)" srcset="./github-metrics-dark.svg?v=8d50d88b99f45ffc#gh-dark-mode-only">
-  <source media="(prefers-color-scheme: light)" srcset="./github-metrics-light.svg?v=8d50d88b99f45ffc#gh-light-mode-only">
-  <img alt="A year of GitHub contributions, streaks and languages. Open the interactive calendar." width="100%" src="./github-metrics-light.svg?v=8d50d88b99f45ffc">
+  <source media="(max-width: 560px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 960px) and (prefers-color-scheme: dark)" srcset="assets/activity-small-dark.svg?v=2d1c2ea15417">
+  <source media="(max-width: 560px), (min-width: 768px) and (max-width: 960px)" srcset="assets/activity-small-light.svg?v=834b3a4edaed">
+  <source media="(prefers-color-scheme: dark)" srcset="./github-metrics-dark.svg?v=017b9809fde23326#gh-dark-mode-only">
+  <source media="(prefers-color-scheme: light)" srcset="./github-metrics-light.svg?v=017b9809fde23326#gh-light-mode-only">
+  <img alt="A year of GitHub contributions, streaks and languages. Open the interactive calendar." width="100%" src="./github-metrics-light.svg?v=017b9809fde23326">
 </picture></a>
 </p>
 
